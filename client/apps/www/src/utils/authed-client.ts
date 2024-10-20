@@ -5,7 +5,7 @@ export const authedClient = async () => {
   const cookieStore = await cookies();
   const cookieString = cookieStore.toString();
   const client = createClient({
-    baseUrl: "http://localhost:5003",
+    baseUrl: process.env.NEXT_PUBLIC_API_URL,
     credentials: "include",
     headers: {
       Cookie: cookieString,

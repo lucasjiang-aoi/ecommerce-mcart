@@ -1,8 +1,6 @@
-import { createClient, createConfig } from "@hey-api/client-fetch";
+import { createClient } from "@hey-api/client-fetch";
 
-export const client = createClient(
-  createConfig({
-    baseUrl: "http://localhost:5003",
-    credentials: "include",
-  }),
-);
+export const client = createClient({
+  baseUrl: process.env.NEXT_PUBLIC_API_URL,
+  credentials: "include",
+});

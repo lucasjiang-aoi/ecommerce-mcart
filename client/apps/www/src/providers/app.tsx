@@ -6,7 +6,7 @@ import {
   UIProvider,
   UIStyleProvider,
 } from "@jamsr-ui/react";
-import { QueryProvider } from "./client";
+import { QueryProvider } from "@repo/components/query-client";
 
 type Props = {
   children: React.ReactNode;

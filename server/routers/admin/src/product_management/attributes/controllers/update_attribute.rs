@@ -11,7 +11,7 @@ use super::{ AttributeMessage, AttributeModel, dtos::UpdateAttributeResponseDto 
     tag = "Attribute",
     params(("id", description = "Attribute Id", min_length = 24, max_length = 24)),
     context_path = "/product-management/attributes",
-    responses((status = 200, description = "server information", body = UpdateAttributeResponseDto))
+    responses((status = 200, description = "update success", body = UpdateAttributeResponseDto))
 )]
 #[patch("/{id}")]
 pub async fn update_attribute(

@@ -92,7 +92,7 @@ export const ProductExtraDetails = () => {
               <Typography
                 as="h3"
                 variant="h2"
-                className="font-bold uppercase"
+                className="uppercase"
               >
                 {item.heading}
               </Typography>
@@ -103,7 +103,6 @@ export const ProductExtraDetails = () => {
                       <Typography
                         as="h5"
                         variant="h5"
-                        className="font-medium"
                       >
                         {feature.heading}
                       </Typography>

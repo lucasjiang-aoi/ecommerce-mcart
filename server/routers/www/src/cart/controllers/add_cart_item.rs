@@ -31,8 +31,6 @@ pub async fn add_cart_item(
 
     let product = entity::product::Entity
         ::find_by_id(&product_id)
-        // .select_only()
-        // .column(entity::product::Column::Title)
         .one(db).await?
         .ok_or_else(|| { HttpError::not_found("Invalid product") })?;
 
